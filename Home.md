@@ -11,7 +11,15 @@ Welcome to the Spring-Cloud-Microservice wiki!
 |사용자 정보, 주문 내역 조회|/user-service/users/{user_id}|/users/{user_id}|GET|
 
 ### Catalogs APIs
+|기능|URI(API Gateway 사용 시)|URI(API Gateway 미사용 시)|HTTP Method|
+|:---|:---|:---|:---:|
+|상품 목록 조회|/catalog-service/catalogs|/catalogs|GET|
+
 ### Ordes APIs
+|기능|URI(API Gateway 사용 시)|URI(API Gateway 미사용 시)|HTTP Method|
+|:---|:---|:---|:---:|
+|사용자 별 상품 주문|/order-service/{user_id}/orders|/{user_id}/orders|POST|
+|사용자 별 주문 내역 조회|/order-service/{user_id}/orders|/{user_id}/orders|GET|
 
 ### Sample
 |제목|내용|설명|
