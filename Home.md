@@ -4,11 +4,12 @@ Welcome to the Spring-Cloud-Microservice wiki!
 ### Users APIs
 |기능|URI(API Gateway 사용 시)|URI(API Gateway 미사용 시)|HTTP Method|
 |:---|:---|:---|:---:|
+|환영 메시지|/user-service/users/welcome|/welcome|GET|
+|Service 상태 확인|/user-service/users/health_check|/health_check|GET|
 |사용자 정보 등록|/user-service/users|/users|POST|
 |전체 사용자 조회|/user-service/users|/users|GET|
 |사용자 정보, 주문 내역 조회|/user-service/users/{user_id}|/users/{user_id}|GET|
-|Service 상태 확인|/user-service/users/health_check|/health_check|GET|
-|환영 메시지|/user-service/users/welcome|/welcome|GET|
+
 ### Catalogs APIs
 ### Ordes APIs
 
